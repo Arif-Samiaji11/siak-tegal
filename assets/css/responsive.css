@@ -1,0 +1,75 @@
+@media(max-width:1200px){
+
+#menu-container{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+header{
+
+padding:15px 20px;
+
+flex-direction:column;
+
+gap:15px;
+
+}
+
+.hero h1{
+
+font-size:38px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+#menu-container{
+
+grid-template-columns:1fr;
+
+}
+
+.menu-section{
+
+padding:40px 20px;
+
+}
+
+.hero-logo{
+
+width:120px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.hero h1{
+
+font-size:30px;
+
+}
+
+.logo-area h2{
+
+font-size:18px;
+
+}
+
+#clock{
+
+font-size:22px;
+
+}
+
+}

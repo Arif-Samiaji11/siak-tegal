@@ -1,0 +1,97 @@
+/*==================================
+ANIMATION
+==================================*/
+
+@keyframes floating{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-12px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+.hero-logo{
+
+animation:floating 5s ease-in-out infinite;
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(50px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.hero h1{
+
+animation:fadeUp 1.2s ease;
+
+}
+
+.hero p{
+
+animation:fadeUp 1.6s ease;
+
+}
+
+.menu-card{
+
+animation:fadeUp .8s ease;
+
+}
+
+@keyframes glow{
+
+0%{
+
+box-shadow:0 0 20px rgba(66,165,245,.2);
+
+}
+
+50%{
+
+box-shadow:0 0 40px rgba(66,165,245,.6);
+
+}
+
+100%{
+
+box-shadow:0 0 20px rgba(66,165,245,.2);
+
+}
+
+}
+
+.menu-icon{
+
+animation:glow 3s infinite;
+
+}

@@ -1,0 +1,390 @@
+/* =====================================================
+   SIAK TEGAL
+   STYLE.CSS
+===================================================== */
+
+:root{
+
+    --primary:#0B3C6D;
+    --secondary:#1565C0;
+    --accent:#42A5F5;
+    --gold:#FFC107;
+
+    --white:#ffffff;
+
+    --dark:#081C35;
+
+    --glass:rgba(255,255,255,.12);
+
+    --border:rgba(255,255,255,.18);
+
+    --shadow:0 20px 50px rgba(0,0,0,.35);
+
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#081C35;
+
+    color:#fff;
+
+    overflow-x:hidden;
+
+    min-height:100vh;
+
+    position:relative;
+
+}
+
+/*==========================
+BACKGROUND
+==========================*/
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    left:0;
+    top:0;
+
+    width:100%;
+    height:100%;
+
+    background:url("../img/background/bg-tegal.jpg") center center;
+
+    background-size:cover;
+
+    filter:brightness(.35);
+
+    z-index:-5;
+
+}
+
+.overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+
+    linear-gradient(
+    135deg,
+    rgba(8,28,53,.85),
+    rgba(11,60,109,.75),
+    rgba(21,101,192,.60)
+    );
+
+    z-index:-4;
+
+}
+
+/*==========================
+PARTICLE
+==========================*/
+
+#particleCanvas{
+
+    position:fixed;
+
+    inset:0;
+
+    width:100%;
+
+    height:100%;
+
+    z-index:-3;
+
+}
+
+/*==========================
+HEADER
+==========================*/
+
+header{
+
+    width:100%;
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 60px;
+
+    backdrop-filter:blur(18px);
+
+    background:rgba(0,0,0,.15);
+
+    border-bottom:1px solid rgba(255,255,255,.15);
+
+    z-index:999;
+
+}
+
+.logo-area{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.logo-area img{
+
+    width:58px;
+
+}
+
+.logo-area h2{
+
+    font-size:26px;
+
+    font-weight:700;
+
+}
+
+.logo-area span{
+
+    opacity:.8;
+
+    font-size:14px;
+
+}
+
+/*==========================
+CLOCK
+==========================*/
+
+.clock-box{
+
+    text-align:right;
+
+}
+
+#clock{
+
+    font-size:28px;
+
+    font-weight:700;
+
+}
+
+#date{
+
+    font-size:14px;
+
+    opacity:.8;
+
+}
+
+/*==========================
+HERO
+==========================*/
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    padding:120px 20px 60px;
+
+}
+
+.hero-logo{
+
+    width:160px;
+
+    margin-bottom:30px;
+
+}
+
+.hero h1{
+
+    font-size:60px;
+
+    font-weight:800;
+
+    line-height:1.2;
+
+    text-shadow:0 10px 30px rgba(0,0,0,.45);
+
+}
+
+.hero p{
+
+    margin-top:25px;
+
+    font-size:22px;
+
+    opacity:.9;
+
+    letter-spacing:2px;
+
+}
+
+/*==========================
+MENU
+==========================*/
+
+.menu-section{
+
+    width:100%;
+
+    padding:80px 60px;
+
+}
+
+#menu-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+}
+
+/* Card akan dibuat oleh JavaScript */
+
+.menu-card{
+
+    background:var(--glass);
+
+    border:1px solid var(--border);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:22px;
+
+    padding:40px 25px;
+
+    transition:.35s;
+
+    cursor:pointer;
+
+    box-shadow:var(--shadow);
+
+    text-align:center;
+
+}
+
+.menu-card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:rgba(255,255,255,.35);
+
+}
+
+.menu-icon{
+
+    width:90px;
+
+    height:90px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:42px;
+
+    color:#fff;
+
+    margin-bottom:25px;
+
+    background:linear-gradient(
+    135deg,
+    var(--secondary),
+    var(--accent)
+    );
+
+}
+
+.menu-card h3{
+
+    margin-bottom:15px;
+
+    font-size:24px;
+
+}
+
+.menu-card p{
+
+    font-size:15px;
+
+    opacity:.85;
+
+    line-height:28px;
+
+}
+
+/*==========================
+FOOTER
+==========================*/
+
+footer{
+
+    padding:70px 20px;
+
+    text-align:center;
+
+    margin-top:60px;
+
+    backdrop-filter:blur(18px);
+
+    background:rgba(255,255,255,.05);
+
+    border-top:1px solid rgba(255,255,255,.15);
+
+}
+
+footer h3{
+
+    margin-bottom:15px;
+
+}
+
+footer p{
+
+    opacity:.8;
+
+}
